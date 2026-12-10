@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/vadoimichi83/cozytag-web/releases/download/v0.2.0/CraftTag-Web-0.2.0.zip",
-  "checksum": "bee8e4b74d77e3bce319fcfc71372d2f245fe821649d8eae3239aafd06d7f22c",
-  "minimumNativeVersion": "0.1.10",
-  "notes": "CraftTag 0.2.0",
-  "signature": "7rvy2lu/6ogcHzMQg1c1C/pS0lZ0O2yzM6tXSl68dZnH2OWXoOLy/wKYWRm1EezeRDbznfS+JX8nOZOPYYhN3w=="
+  "version": "0.2.1",
+  "url": "https://github.com/vadoimichi83/cozytag-web/releases/download/v0.2.1/CraftTag-Web-0.2.1.zip",
+  "checksum": "c734819b7e2f0866a0c2afaf781cba40afe91c99f4ee3690f0e859413d805694",
+  "minimumNativeVersion": "0.2.1",
+  "notes": "CraftTag 0.2.1",
+  "signature": "04YDnc/6s5r+ZldgekHqRavBKqa2z2xJFTMlIaFCGpxQol9+8sCeFd+y5+iuuNI8SRlSj8sriDOlIdnQFP0OqQ=="
 }

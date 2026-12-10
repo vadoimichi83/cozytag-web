@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/vadoimichi83/cozytag-web/releases/download/v0.2.0/CraftTag-Windows-x64-Setup.msi",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTzYyV3IwdXdrSWp1dVdSQUdRaEE4ekczL0dHTVZleWtybGFML2hDcHo1cUFFL0RlWTJmWWd3UkRQRWY3Yll3TjNuekYyOURSNG1LTjZKY1krWjVuY2QxZE52UEVCMGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIxMzM3CWZpbGU6Q3JhZnRUYWdfMC4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi4wCnYwVG41NExDZFVGODdKSTBkZTErWnJsQTg0SlhTM096N0d0YTI5QllPZk5sbE5jTStSN0J6S1BKMlNUa3JvdXEzS2s1ZExkMmw5OWI4R3hWdWVCb0N3PT0K"
+                                             "url":  "https://github.com/vadoimichi83/cozytag-web/releases/download/v0.2.1/CraftTag-Windows-x64-Setup.msi",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTzYyV3IwdXdrSWc5WGcyb3FDSmtXTVBFd3QvNS9PK0VrMk9mOU9RRWxlNzE1U1RXNldlbC9tQlFrY0ptUStBTk5TOGpuUWV6eGNLVFQzalg4WXFJSzF6dEFKZ2V0UXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4NjU5CWZpbGU6Q3JhZnRUYWdfMC4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi4xCjNiVnFFZ3NQM05OQ3JCd0Z2YSt4RUpyRkRyQWdlWkdEaTN5a3JsbkYrQnpjTm1tTEd5bkg3TFdzWjVheHk4NDRDdnREUzExTXNnaEpScHlTcktsWkJnPT0K"
                                          }
                   },
-    "pub_date":  "2026-12-09T13:02:02Z",
-    "version":  "0.2.0",
-    "notes":  "CraftTag 0.2.0"
+    "pub_date":  "2026-12-10T16:03:29Z",
+    "version":  "0.2.1",
+    "notes":  "CraftTag 0.2.1"
 }
